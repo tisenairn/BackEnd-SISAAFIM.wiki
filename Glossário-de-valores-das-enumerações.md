@@ -11,9 +11,9 @@ O documento a seguir deverá auxiliar a utilizar estes valores enumeradores e co
 ## Sumário
 ### atributos que deverão ser enumerados:
 ## Imóvel:
-* [Natureza](https://github.com/tisenairn/SMTSIS/wiki/Glossário-de-valores-das-enumerações#natureza);
-* [Loteamento;](https://github.com/tisenairn/SMTSIS/wiki/Glossário-de-valores-das-enumerações#loteamento)
-* [Endereço do Imóvel:](https://github.com/tisenairn/SMTSIS/wiki/Glossário-de-valores-das-enumerações#endereço-do-imóvel)
+* [Natureza](#natureza);
+* [Loteamento;](#loteamento)
+* [Endereço do Imóvel:](#endereço-do-imóvel)
   - Tipo de Subunidade;
   - Bairro;
   - Edifício;
