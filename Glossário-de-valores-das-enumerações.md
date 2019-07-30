@@ -1,0 +1,679 @@
+
+
+***
+
+## Introdução
+  Visto que algumas entidades que serão tratadas no sistema, possuem atributos com valores predefinidos, por exemplo, um imóvel possui duas naturezas: Predial ou Territorial, estas, podem ser enumeradas, isto quer dizer que, a palavra "Predial" estará intrinsecamente relacionada com o valor inteiro 0, por conseguinte, a palavra Territorial relacionar-se-á com o valor de número 1; baseado nisto, decidimos demarcá-los com enumeradores. Esta abordagem nos traz mais performance, um ganho exponencial nas transações do banco de dados.
+O documento a seguir deverá auxiliar a utilizar estes valores enumeradores e conhecer os valores enumerados.
+
+
+## Sumário
+### atributos que deverão ser enumerados:
+## Imóvel:
+* [Natureza](https://github.com/tisenairn/SMTSIS/wiki/_new#natureza);
+* [Loteamento;](https://github.com/tisenairn/SMTSIS/wiki/_new#loteamento)
+* [Endereço do Imóvel:](https://github.com/tisenairn/SMTSIS/wiki/_new#endereço-do-imóvel)
+  - Tipo de Subunidade;
+  - Bairro;
+  - Edifício;
+* [Informações da Unidade:](https://github.com/tisenairn/SMTSIS/wiki/_new#informações-da-unidade)
+  - Limitação;
+  - Patrimônio;
+* [Informações da Edificação:](https://github.com/tisenairn/SMTSIS/wiki/_new#informações-da-edificação)
+  - Tipo de Imóvel;
+  - Tipo de Estrutura;
+  - Utilização do Imóvel;
+  - Padrão de Qualidade;
+* [Informações do Terreno:](https://github.com/tisenairn/SMTSIS/wiki/_new#informações-do-terreno)
+  - Pedologia;
+  - Topografia;
+  - Estado de Conservação;
+  - Situação do Terreno;
+
+***
+
+#### O modelo abaixo descreve como as enumerações se comportam na API e o que, cada valor inteiro (enumerador) representa como valor enumerado (String).
+
+> Layout de Formatação do Glossário:
+
+<**valor-enumerador**> - <`String-formatada-no-padrão-do-sistema/Valor enumerado`>
+
+> [FAQ] - Quanto a interpretação da formatação do Glossário:
+
+> O que é "<>"? Indica a posição onde está localizado o item descrito, serve apenas para exemplificar o formato.
+
+> O que é o valor enumerador? É o valor no qual a API do sistema se encarrega de atribuir, este que enumera o valor do <String-formatada-no-padrão-do-sistema/Valor enumerado> - Está em negrito;
+
+> O que é o String-formatada-no-padrão-do-sistema/Valor enumerado? é o nome que foi estabelecido na API, este, não pode conter, símbolos ou acentuações. Está em grifado;
+
+
+***
+
+## `Imóvel`:
+
+### `Natureza`:
+**0** - `PREDIAL,`
+**1** - `TERRITORIAL;`
+
+### `Loteamento`:
+**0** - `CENTRO,`
+**1** - `SANTO_ANTONIO_DO_POTENGI,`
+**2** - `REGOMOLEIRO,`
+**3** - `NOVO_AMARANTE,`
+**4** - `JARDIM_LOLA,`
+**5** - `CONJUNTO_AMARANTE,`
+**6** - `GOLANDIM,`
+**7** - `DESM_RAVENNA_II,`
+**8** - `NEBRASKA,`
+**9** - `SANTA_LUZIA,`
+**10** - `PARQUE_DAS_CERAMICAS,`
+**11** - `ALMEIDAO,`
+**12** - `SAMBURA,`
+**13** - `SAMBURA_II,`
+**14** - `CANAA,`
+**15** - `PARQUE_DOS_SONHOS,`
+**16** - `CONJ_MONTE_LIBANO,`
+**17** - `SOL_NASCENTE,`
+**18** - `SAO_FRANCISCO_II,`
+**19** - `PARQUE_DOS_EUCALIPTOS,`
+**20** - `CONJUNTO_RES_PARQUE_DOS_COQUEIROS,`
+**21** - `JARDIM_LEBLOM,`
+**22** - `GIZELDA_CAMARA,`
+**23** - `BELA_VISTA,`
+**24** - `PATAMAR_I,`
+**25** - `PATAMAR_II,`
+**26** - `VEGA,`
+**27** - `CONJUNTO_PROLAR,`
+**28** - `ALAMEDA_POTIGUAR,`
+**29** - `CONJUNTO_ALAMEDA_,`
+**30** - `SAO_DOMINGOS,`
+**31** - `SAO_FRANCISCO_I,`
+**32** - `CAPINHACU,`
+**33** - `CONJUNTO_RES_MORADA_ESPACO_ABERTO,`
+**34** - `LISBOA,`
+**35** - `PARQUE_IGARACU,`
+**36** - `SANTO_ANTONIO,`
+**37** - `ESPLANADA,`
+**38** - `REGOMOLEIRO_LOT,`
+**39** - `ESPLANADA_II,`
+**40** - `PARQUE_MONTE_LIBANO_LOT,`
+**41** - `VILA_SAO_JORGE,`
+**42** - `BELO_HORIZONTE,`
+**43** - `JARDIM_REDENCAO,`
+**44** - `NOVO_JARDIM_REDENCAO_I,`
+**45** - `NOVO_JARDIM_REDENCAO_II,`
+**46** - `NOVA_ZELANDIA,`
+**47** - `PARQUE_INDUSTRIAL,`
+**48** - `CAMPO_BELO,`
+**49** - `BOA_VISTA_I,`
+**50** - `BOA_VISTA_II,`
+**51** - `BOA_VISTA_III,`
+**52** - `JARDIM_,`
+**53** - `JARDIM_BRASIL,`
+**54** - `JARDIM_FRANCESA,`
+**55** - `SAO_PEDRO_NOVO_AMARANTE,`
+**56** - `SAO_PEDROSTO_ANT,`
+**57** - `MANOEL_BEZERRA_NOVO_AMARAN,`
+**58** - `VILA_PARAISO,`
+**59** - `JOAO_ANGELO_DA_FONSECA,`
+**60** - `PARQUE_MONTE_LIBANO,`
+**61** - `MONTE_LIBANO_II,`
+**62** - `CONJUNTO_REGO_MOLEIRO_III,`
+**63** - `PADRE_JOAO_MARIA_BARREIROS,`
+**64** - `SAO_FRANCISCO_III,`
+**65** - `NOVO_SAO_GONCALO,`
+**66** - `ALTO_DE_SAO_GONCALO,`
+**67** - `ALTO_DAS_COLINAS,`
+**68** - `SANTA_TEREZINHA_I,`
+**69** - `SANTA_TEREZINHA_II,`
+**70** - `SANTA_TEREZINHA_III,`
+**71** - `NOVA_ALVORADA,`
+**72** - `RECANTO,`
+**73** - `REGO_MOLEIRO_I,`
+**74** - `REGO_MOLEIRO_II,`
+**75** - `NOVA_ZELANDIA_II,`
+**76** - `GANCHO,`
+**77** - `PLANALTO,`
+**78** - `TEREZA_G_DA_SILVA,`
+**79** - `NOVO_MILENIO,`
+**80** - `HORIZONTE,`
+**81** - `SAO_CARLOS,`
+**82** - `PARQUE_DAS_ROSAS,`
+**83** - `ENCANTO,`
+**84** - `BARREIROS,`
+**85** - `OLHO_D_AGUA_DO_CARRILHO,`
+**86** - `MORADA_ESPACO_ABERTO,`
+**87** - `JARDIM_BELO_HORIZONTE,`
+**88** - `MASSARANDUBA_ZONA_EXP_URBANA,`
+**89** - `DT_INDUSTRIAL,`
+**90** - `PASSAGEM_DA_VILA,`
+**91** - `AMARANTE,`
+**92** - `JARDIM_PETROPOLIS_SETOR_A,`
+**93** - `CONJUNTO_IPE_AMARANTE,`
+**94** - `LAGOA_AZUL_LOT,`
+**95** - `GUANDUBA,`
+**96** - `NOVA_MARBELLA,`
+**97** - `SAO_JOSE,`
+**98** - `SERRINHA,`
+**99** - `CAMPOS_VERDES_BOULEVARD,`
+**100** - `CIDADE_DAS_FLORES,`
+**101** - `PLAZA_GARDENS,`
+**102** - `CIDADE_DAS_ROSAS,`
+**103** - `DESM_PORTO_BELLO,`
+**104** - `DESM_CAMPOS_VERDES_FASE_I,`
+**105** - `DESM_CAMPOS_VERDES_FASE_II,`
+**106** - `SOLAR_DOS_IPES,`
+**107** - `DESM_RAVENNA_I,`
+**108** - `JUNCARA,`
+**109** - `GUAJIRU,`
+**110** - `DESM_ARUANA,`
+**111** - `DESM_RAVENNA_III,`
+**112** - `DESM_MONTEZANO_GLEBA_17,`
+**113** - `DESM_RENATO_BANDEIRA,`
+**114** - `DESM_MIRANTE_DO_SOL_I,`
+**115** - `DESM_MIRANTE_DO_SOL_II,`
+**116** - `DESM_MIRANTE_DO_SOL_III,`
+**117** - `DESM_MIRANTE_DO_SOL_IV,`
+**118** - `DESM_BOSQUE_DOS_COQUEIROS,`
+**119** - `COQUEIROS,`
+**120** - `PAU_FERRO,`
+**121** - `MILHARADA,`
+**122** - `BRASIL_RESID_JOMAR_ALECRIM,`
+**123** - `LAGOA_AZUL,`
+**124** - `BRASIL_RESID_LUIZA_QUEIROZ,`
+**125** - `GREEN_PARK,`
+**126** - `BURITI,`
+**127** - `PARK_BOULEVARD,`
+**128** - `JARDIM_PETROPOLIS_SETOR_B,`
+**129** - `CHACARA_BEIJA_FLOR,`
+**130** - `SANTA_LUCIA,`
+**131** - `BOSQUE_DAS_LEUCENAS,`
+**132** - `PARQUE_AMARANTE,`
+**133** - `FLORIDA_PARK,`
+**134** - `CISPLATINA,`
+**135** - `JARDIM_PETROPOLIS_SETOR_C,`
+**136** - `CIDADE_DAS_FLORES_II,`
+**137** - `DESM_JOANA_MARQUES,`
+**138** - `RECANTO_DAS_PALMEIRAS,`
+**139** - `CIDADE_DAS_ROSAS_II,`
+**140** - `JARDIM_PLANALTO,`
+**141** - `JACAREPAGUA,`
+**142** - `RECANTO_DOS_PASSAROS,`
+**143** - `FLORES_DO_CAMPO,`
+**144** - `GENOVA,`
+**145** - `FLORES_DO_CAMPO_II,`
+**146** - `POTENGI,`
+**147** - `NOVO_HORIZONTE,`
+**148** - `OLHO_DAGUA_DO_CHAPEU,`
+**149** - `CONJUNTO_HABITACIONAL_DE_TODOS,`
+**150** - `RIO_DA_PRATA,`
+**151** - `VISTA_DO_ALTO_TRIGUEIROS,`
+**152** - `BOSQUE_RESIDENCIAL_NATAL_NORTE,`
+**153** - `SANTA_BEATRIZ,`
+**154** - `JARDIM_BOTANICO,`
+**155** - `BELA_VISTA_EXPANSAO_URBANA,`
+**156** - `BELO_MONTE,`
+**157** - `CALIFORNIA,`
+**158** - `BOSQUE_DAS_TULIPAS,`
+**159** - `CATAMBOEIRA,`
+**160** - `MIRANTES_DA_LAGOA,`
+**161** - `DESM_VILLAGE,`
+**162** - `SAO_FRANCISCO,`
+**163** - `CONJUNTO_DE_TODOS,`
+**164** - `CHA_DO_MORENO,`
+**165** - `PARQUE_DAS_ANDORINHAS,`
+**166** - `JARDIM_ARVOREDO,`
+**167** - `DESM_JARDIM_PETROPOLIS,`
+**168** - `ALAGADICO_GRANDE,`
+**169** - `SANTA_HELENA,`
+**170** - `RIACHO_DO_MEIO,`
+**171** - `CIDADE_JARDIM,`
+**172** - `DESM_ALTO_DA_LAGOA,`
+**173** - `OLHO_DAGUA_DOS_LUCAS,`
+**174** - `RESIDENCIAL_ARAUCARIA,`
+**175** - `RESIDENCIAL_FLAMBOYANT,`
+**176** - `DESM_IGARACU_I,`
+**177** - `DESM_LOTES_01_AO_51,`
+**178** - `KERME_SOL,`
+**179** - `LAGOA_DE_PEDRAS,`
+**180** - `FAZENDA_PEQUECABA,`
+**181** - `FAZENDA_MILHARADA,`
+**182** - `RESIDENCIAL_PADRE_JOAO_MARIA,`
+**183** - `DESM_MASSARANDUBA,`
+**184** - `SOLAR_DO_POTENGI,`
+**185** - `LOTEAMENTO_VILA_SAO_JORGE_ESPECIAL,`
+**186** - `GRANJA_REGINA_LUCIA,`
+**187** - `GENIPAPO,`
+**188** - `SANTA_TEREZINHA,`
+**189** - `FAZENDA_JACOBINA,`
+**190** - `FLORIDA_PARK_II,`
+**191** - `DESM_GUAGIRUMIRIM_XINGU,`
+**192** - `SERRINHA_DE_CIMA,`
+**193** - `BARRO_DURO,`
+**194** - `PADRE_JOAO_MARIA,`
+**195** - `ESPLANADA_JARDIM,`
+**196** - `JARDIM_SETE_CASCOS,`
+**197** - `IGREJA_NOVA,`
+**198** - `CAPELA_SAO_JOSE,`
+**199** - `POCO_DE_PEDRA,`
+**200** - `COND_RES_SAO_GONCALO,`
+**201** - `SMART_CITY_NATAL,`
+**202** - `ALTO_PLANO,`
+**203** - `SANTOS_DUMONT,`
+**204** - `MIRANTE_DA_LAGOA_ML2,`
+**205** - `SITIO_OITEIROS,`
+**206** - `DESM_SANTA_HELENA,`
+**207** - `DESM_LISBOA,`
+**208** - `NOVA_MARBELLA_II,`
+**209** - `URUACU,`
+**210** - `PAJUCARA,`
+**211** - `BOSQUE_RESIDENCIAL;`
+
+### `Endereço do Imóvel`:
+#### `Tipo de Subunidade`:
+
+**0** - `ANDAR,`
+**1** - `ANEXO,`
+**2** - `APARTAMENTO,`
+**3** - `BOX,`
+**4** - `CASA,`
+**5** - `CHALE,`
+**6** - `CINEMA,`
+**7** - `CLINICA,`
+**8** - `CLUBE,`
+**9** - `COMERCIAL,`
+**10** - `COMPARTIMENTO,`
+**11** - `CONJUNTO,`
+**12** - `DEPOSITO,`
+**13** - `DUPLEX,`
+**14** - `ED_ESPECIAL,`
+**15** - `ESCOLA,`
+**16** - `FINANCEIRA,`
+**17** - `GALPAO,`
+**18** - `GARAGEM,`
+**19** - `GLEBA,`
+**20** - `HOSPITAL,`
+**21** - `HOTEL,`
+**22** - `INDUSTRIA,`
+**23** - `JUNTO,`
+**24** - `LOJA,`
+**25** - `LOTE,`
+**26** - `ONDE_EXISTIU,`
+**27** - `P_POSTERIOR,`
+**28** - `PAVIMENTO,`
+**29** - `PRACA,`
+**30** - `QUADRA,`
+**31** - `SALA,`
+**32** - `SOBRADO,`
+**33** - `SOBRELOJA,`
+**34** - `SUBSOLO,`
+**35** - `TEATRO,`
+**36** - `TELHEIRO,`
+**37** - `TERREO,`
+**38** - `UI,`
+**39** - `UNID_C,`
+**40** - `VILA;`
+
+#### `Bairro`:
+
+**0** - `BAIRRO_INEXISTENTE,`
+**1** - `CENTRO,`
+**2** - `SANTO_ANTONIO_DO_POTENGI,`
+**3** - `REGOMOLEIRO,`
+**4** - `NOVO_AMARANTE,`
+**5** - `JARDIM_LOLA,`
+**6** - `GOLANDIM,`
+**7** - `MILHARADA,`
+**8** - `LOTEAMENTO_NEBRASKA,`
+**9** - `LOTEAMENTO_SANTA_LUZIA,`
+**10** - `LOTEAMENTO_PARQUE_DAS_CERAMICAS,`
+**11** - `LOTEAMENTO_ALMEIDAO,`
+**12** - `LOTEAMENTO_SAMBURA,`
+**13** - `LOTEAMENTO_SAMBURA_II,`
+**14** - `LOTEAMENTO_CANAA,`
+**15** - `LOTEAMENTO_PARQUE_DOS_SONHOS_AMARANTE,`
+**16** - `CONJUNTO_MONTE_LIBANO_NOVO_AMARANTE,`
+**17** - `LOTEAMENTO_SOL_NASCENTE_REGOMOLEIRO,`
+**18** - `LOTEAMENTO_SAO_FRANCISCO,`
+**19** - `LOTEAMENTO_PARQUE_DOS_EUCALIPTOS_AMARANTE,`
+**20** - `CONJUNTO_RESIDENCIAL_PARQUE_DOS_COQUEIROS,`
+**21** - `LOTEAMENTO_JARDIM_LEBLOM_GOLANDIM,`
+**22** - `LOTEAMENTO_GIZELDA_CAMARA_NOVO_AMARANTE,`
+**23** - `LOTEAMENTO_BELA_VISTA_AMARANTE,`
+**24** - `LOTEAMENTO_PATAMAR_I_JARDIM_LOLA,`
+**25** - `LOTEAMENTO_PATAMAR_II_JARDIM_LOLA,`
+**26** - `LOTEAMENTO_VEGA_JARDIM_LOLA,`
+**27** - `CONJUNTO_PROLAR_AMARANTE,`
+**28** - `CONJUNTO_ALAMEDA_POTIGUAR_AMARANTE,`
+**29** - `LOTEAMENTO_SAO_DOMINGOS_REGOMOLEIRO,`
+**30** - `LOTEAMENTO_SAO_FRANCISCO_I_REGOMOL,`
+**31** - `LOTEAMENTO_CAPINHACU_MASSARANDUB,`
+**32** - `CONJUNTO_RESIDENCIAL_MORADA_ESPACO_ABERTO,`
+**33** - `LOTEAMENTO_LISBOA_SANTO_ANT_POTENGI_,`
+**34** - `LOTEAMENTO_PARQUE_IGARACU_GUAJIRU,`
+**35** - `SANTO_ANTONIO,`
+**36** - `LOTEAMENTO_ESPLANADA_I_SANTO_ANTONIO,`
+**37** - `LOTEAMENTO_REGOMOLEIRO,`
+**38** - `LOTEAMENTO_ESPLANADA_II_SANTO_ANTONIO,`
+**39** - `LOTEAMENTO_PARQUE_MONTE_LIBANO_REGOMOLEIRO,`
+**40** - `LOTEAMENTO_VILA_SAO_JORGE_GUAJIRU,`
+**41** - `LOTEAMENTO_JARDIM_REDENCAO_GUAJI,`
+**42** - `LOTEAMENTO_NOVO_JARDIM_REDENCAO_I,`
+**43** - `LOTEAMENTO_NOVO_JARDIM_REDENCAO_II,`
+**44** - `LOTEAMENTO_NOVA_ZELANDIA_OLHO_D,`
+**45** - `LOTEAMENTO_PARQUE_INDUSTRIAL_OLHO_D,`
+**46** - `LOTEAMENTO_CAMPO_BELO_OLHO_D,`
+**47** - `LOTEAMENTO_BOA_VISTA_I_JARDINS,`
+**48** - `LOTEAMENTO_BOA_VISTA_II_JARDINS,`
+**49** - `LOTEAMENTO_BOA_VISTA_III_JARDINS,`
+**50** - `LOTEAMENTO_JARDIM_JARDINS,`
+**51** - `LOTEAMENTO_JARDIM_BRASIL_JARDINS,`
+**52** - `LOTEAMENTO_JARDIM_FRANCESA_GUAJI,`
+**53** - `LOTEAMENTO_SAO_PEDRO_AMARANTE,`
+**54** - `LOTEAMENTO_SAO_PEDRO_SANTO_ANT_POTENGI_,`
+**55** - `LOTEAMENTO_MANOEL_BEZERRA_AMARANTE,`
+**56** - `LOTEAMENTO_VILA_PARAISO_OLHO_D,`
+**57** - `LOTEAMENTO_JOAO_ANGELO_DA_FONSECA,`
+**58** - `LOTEAMENTO_MONTE_LIBANO_AMARANTE,`
+**59** - `LOTEAMENTO_MONTE_LIBANO_II_NOVO_AMARA,`
+**60** - `CONJUNTO_REGOMOLEIRO_III,`
+**61** - `LOTEAMENTO_PADRE_JOAO_MARIA,`
+**62** - `LOTEAMENTO_SAO_FRANCISCO_III_GOLANDIM,`
+**63** - `LOTEAMENTO_NOVO_SAO_GONCALO,`
+**64** - `LOTEAMENTO_ALTO_DE_SAO_GONCALO,`
+**65** - `LOTEAMENTO_ALTO_DAS_COLINAS,`
+**66** - `LOTEAMENTO_SANTA_TEREZINHA_I,`
+**67** - `LOTEAMENTO_SANTA_TEREZINHA_II,`
+**68** - `LOTEAMENTO_SANTA_TEREZINHA_III,`
+**69** - `LOTEAMENTO_NOVA_ALVORADA,`
+**70** - `LOTEAMENTO_RECANTO,`
+**71** - `LOTEAMENTO_REGOMOLEIRO_I,`
+**72** - `LOTEAMENTO_REGOMOLEIRO_II,`
+**73** - `NOVA_ZELANDIA_II_OLHO_D,`
+**74** - `LOTEAMENTO_GANCHO_AMARANTE,`
+**75** - `LOTEAMENTO_PLANALTO,`
+**76** - `LOTEAMENTO_TEREZA_G_DA_SILVA_AMARANTE,`
+**77** - `LOTEAMENTO_NOVO_MILENIO_TRIGUEIROS_,`
+**78** - `LOTEAMENTO_HORIZONTE_REGOMOLEIRO_,`
+**79** - `LOTEAMENTO_SAO_CARLOS,`
+**80** - `LOTEAMENTO_PARQUE_DAS_ROSAS,`
+**81** - `LOTEAMENTO_ENCANTO,`
+**82** - `BARREIROS,`
+**83** - `OLHO_DAGUA_DO_CARRILHO,`
+**84** - `MORADA_ESPACO_ABERTO,`
+**85** - `LOTEAMENTO_JARDIM_BELO_HORIZONTE,`
+**86** - `MACARANDUBA,`
+**87** - `DT_INDUSTRIAL,`
+**88** - `PASSAGEM_DA_VILA,`
+**89** - `AMARANTE,`
+**90** - `CONJUNTO_JARDIM_PETROPOLIS,`
+**91** - `CONJUNTO_IPE_AMARANTE,`
+**92** - `LAGOA_AZUL,`
+**93** - `GUANDUBA,`
+**94** - `LOTEAMENTO_NOVA_MARBELLA_REGOMOLEIRO,`
+**95** - `ZONA_RURAL,`
+**96** - `ZONA_DE_EXPANSAO_URBANA,`
+**97** - `OITEIROS,`
+**98** - `GUAJIRU,`
+**99** - `URUACU,`
+**100** - `COQUEIROS,`
+**101** - `IGREJA_NOVA,`
+**102** - `SERRINHA,`
+**103** - `CARNAUBINHA,`
+**104** - `BELA_VISTA,`
+**105** - `CHA_DO_MORENO,`
+**106** - `LADEIRA_GRANDE,`
+**107** - `JACOBINA,`
+**108** - `POCO_DE_PEDRA,`
+**109** - `JACARE_MIRIM,`
+**110** - `PAJUCARA,`
+**111** - `CAMPOS_VERDES_BOULEVARD,`
+**112** - `OLHO_DAGUA_DO_CHAPEU,`
+**113** - `LOTEAMENTO_CIDADE_DAS_FLORES,`
+**114** - `BARRO_DURO,`
+**115** - `LOTEAMENTO_PLAZA_GARDENS,`
+**116** - `OLHO_DAGUA_DE_BAIXO,`
+**117** - `CIDADE_DO_SOL,`
+**118** - `TRIGUEIROS,`
+**119** - `LOTEAMENTO_CIDADE_DAS_ROSAS,`
+**120** - `IGAPO,`
+**121** - `FELIPE_CAMARAO,`
+**122** - `PAU_FERRO,`
+**123** - `UTINGA,`
+**124** - `DESM_BOSQUE_DOS_COQUEIROS,`
+**125** - `JARDIM_PETROPOLIS,`
+**126** - `JARDINS,`
+**127** - `JACAREPAGUA,`
+**128** - `CALIFORNIA,`
+**129** - `CATAMBOEIRA,`
+**130** - `JARDIM_ARVOREDO,`
+**131** - `OLHO_DAGUA,`
+**132** - `RIACHO_DO_MEIO,`
+**133** - `NOVO_SAO_GONCALO,`
+**134** - `JENIPAPU,`
+**135** - `SANTA_TEREZINHA,`
+**136** - `RIO_DA_PRATA,`
+**137** - `OUTROS,`
+**138** - `SANTOS_DUMONT,`
+**139** - `DESM_LISBOA_SANTO_ANTONIO;`
+
+#### `Edifício`:
+
+**0** - `CONJUNTO_REGOMOLEIRO_III,`
+**1** - `CONJUNTO_JARD_PETROPOLIS,`
+**2** - `CONDOMINIO_BRISA_POTENGI_I,`
+**3** - `CONDOMINIO_BRISA_POTENGI_II,`
+**4** - `CONDOMINIO_PORTO_DO_POTENGI,`
+**5** - `CONDOMINIO_CORAIS_DO_POTENGI_I,`
+**6** - `CONDOMINIO_GAMBOA_POTENGI_I,`
+**7** - `CONDOMINIO_GAMBOA_POTENGI_II,`
+**8** - `CONDOMINIO_GAMBOA_POTENGI_III,`
+**9** - `CONDOMINIO_GAMBOA_POTENGI_IV,`
+**10** - `CONDOMINIO_CORAIS_DO_POTENGI_II,`
+**11** - `CONDOMINIO_CORAIS_DO_POTENGI_III,`
+**12** - `CONDOMINIO_CORAIS_DO_POTENGI_IV,`
+**13** - `CONDOMINIO_CORAIS_DO_POTENGI_V,`
+**14** - `CONJUNTO_AIRTON_SENNA,`
+**15** - `CONDOMINIO_VILA_PARAISO,`
+**16** - `CONDOMINIO_BELEM,`
+**17** - `ARTE_OPERA_I,`
+**18** - `ARTE_OPERA_II,`
+**19** - `RESIDENCIAL_AMAZONAS,`
+**20** - `RESIDENCIAL_VILA_FLOR,`
+**21** - `PARQUE_DOS_GIRASSOIS,`
+**22** - `MANARI,`
+**23** - `CONDOMINIO_RECANTO_DAS_ARVORESIDENCIAL_I,`
+**24** - `CONDOMINIO_MIRANTES_DA_LAGOA_1,`
+**25** - `RESIDENCIAL_GERBERA,`
+**26** - `JARDIM_DOS_LIRIOS,`
+**27** - `JARDIM_DAS_HORTENCIAS,`
+**28** - `CONDOMINIO_PORTO_DO_POTENGI_II,`
+**29** - `CONDOMINIO_PORTO_DO_POTENGI_III,`
+**30** - `CONDOMINIO_PORTO_DO_POTENGI_IV,`
+**31** - `CONDOMINIO_PORTO_DO_POTENGI_V,`
+**32** - `CONDOMINIO_PORTO_DO_POTENGI_VI,`
+**33** - `RESIDENCIAL_INTERCITIES,`
+**34** - `CONDOMINIO_CORAIS_DO_POTENGI_VI,`
+**35** - `CONDOMINIO_CORAIS_DO_POTENGI_VII,`
+**36** - `CONDOMINIO_CORAIS_DO_POTENGI_VIII,`
+**37** - `CONDOMINIO_CORAIS_DO_POTENGI_10,`
+**38** - `CONDOMINIO_CORAIS_DO_POTENGI_11,`
+**39** - `CONDOMINIO_RESIDENCIAL_VILLAGE,`
+**40** - `CONDOMINIO_LUANA_AVILA,`
+**41** - `ESCOLA_LEA_FELIPE,`
+**42** - `CONDOMINIO_RESIDENCIAL_SAO_GONCALO,`
+**43** - `SHOCK_SHOW,`
+**44** - `CONDOMINIO_ALHAMBRA_I,`
+**45** - `CONDOMINIO_RESIDENCIAL_PORTO_UNICO,`
+**46** - `CONDOMINIO_RESIDENCIAL_CIDADE_DO_CABO,`
+**47** - `RESIDENCIAL_CANTO_DOS_PASSAROS,`
+**48** - `RESIDENCIAL_JEQUITIBA,`
+**49** - `RAIZEN_COMBUSTIVEIS_S_A_,`
+**50** - `CONDOMINIO_SAO_GONCALO_AMARANTE_01,`
+**51** - `RESIDENCIAL_IPE_AMARELO,`
+**52** - `CONDOMINIO_SAO_GONCALO_AMARANTE_02,`
+**53** - `RESIDENCIAL_JACARANDA,`
+**54** - `CONDOMINIO_SAO_GONCALO_AMARANTE_03,`
+**55** - `CONDOMINIO_SAO_GONCALO_AMARANTE_04,`
+**56** - `RESIDENCIAL_PIRANGI,`
+**57** - `CONDOMINIO_SAO_GONCALO_AMARANTE_05,`
+**58** - `RESIDENCIAL_TIBAU_DO_SUL,`
+**59** - `CONDOMINIO_SAO_GONCALO_AMARANTE_06,`
+**60** - `CONJUNTO_IPE_GANCHO,`
+**61** - `RESIDENCIAL_ARAUCARIA,`
+**62** - `RESIDENCIAL_FLAMBOYANT,`
+**63** - `AREA_REM_CID_DOS_PINTORESIDENCIAL_I_A,`
+**64** - `AREA_REM_CID_DOS_PINTORESIDENCIAL_I_B,`
+**65** - `AREA_REM_CID_DOS_PINTORESIDENCIAL_I_C,`
+**66** - `AREA_REM_CID_DOS_PINTORESIDENCIAL_III,`
+**67** - `QUINTA_DO_GUAJIRU_I,`
+**68** - `QUINTA_DO_GUARIJU_II,`
+**69** - `QUINTA_DO_GUARIJU_III,`
+**70** - `QUINTA_DO_GUARIJU_IV,`
+**71** - `QUINTA_DO_GUARIJU_V,`
+**72** - `QUINTA_DO_GUARIJU_VI,`
+**73** - `QUINTA_DO_GUARIJU_VII,`
+**74** - `QUINTA_DO_GUARIJU_VIII,`
+**75** - `IPES_I,`
+**76** - `IPES_II,`
+**77** - `IPES_III,`
+**78** - `IPES_IV,`
+**79** - `IPES_V,`
+**80** - `IPES_VI,`
+**81** - `IPES_VII,`
+**82** - `IPES_VIII,`
+**83** - `IPES_IX,`
+**84** - `PROSPERAR_RESIDENCE_I,`
+**85** - `PROSPERAR_RESIDENCE_II,`
+**86** - `PROSPERAR_RESIDENCE_III,`
+**87** - `PROSPERAR_RESIDENCE_IV,`
+**88** - `PROSPERAR_RESIDENCE_V,`
+**89** - `RESIDENCIAL_LUXEMBURGO,`
+**90** - `RESIDENCIAL_LARANJEIRAS,`
+**91** - `RESIDENCIAL_GARDENIA,`
+**92** - `BOSQUE_RESIDENCIAL,`
+**93** - `CONFORT_COLISEUM,`
+**94** - `RESIDENCIAL_OLHO_DAGUA_I,`
+**95** - `PORTO_ESPERANCA,`
+**96** - `RESIDENCIAL_DAS_ALAMANDAS,`
+**97** - `RESIDENCIAL_PORTO_UNICO,`
+**98** - `RESIDENCIAL_BARCELONA,`
+**99** - `CONDOMINIO_ESPERANCA_I,`
+**100** - `CONDOMINIO_ACACIAS,`
+**101** - `CONDOMINIO_PORTAL_DAS_FLORES,`
+**102** - `RESIDENCIAL_SAO_GONCALO,`
+**103** - `CONDOMINIO_PARQUE_DAS_FLORES,`
+**104** - `CONDOMINIO_ALAMO,`
+**105** - `CONDOMINIO_BOSQUE_DOS_BURITIS,`
+**106** - `RESIDENCIAL_BARRA_DE_CUNHAU,`
+**107** - `MIRANTES_DA_LAGOA_II,`
+**108** - `RESIDENCIAL_ALTO_DOS_LIRIOS_II,`
+**109** - `RESIDENCIAL_ALTO_DOS_LIRIOS_V,`
+**110** - `RESIDENCIAL_ALTO_DOS_LIRIOS_III,`
+**111** - `RESIDENCIAL_DAS_ORQUIDEAS,`
+**112** - `RESIDENCIAL_ALTO_DOS_LIRIOS_IV,`
+**113** - `RESIDENCIAL_MURIU,`
+**114** - `RESIDENCIAL_GALINHOS,`
+**115** - `RESIDENCIAL_PRAIA_DE_JACUMA,`
+**116** - `RESIDENCIAL_DAS_BROMELIAS_I,`
+**117** - `RESIDENCIAL_DAS_BROMELIAS_II,`
+**118** - `RESIDENCIAL_DAS_BROMELIAS_III,`
+**119** - `CONDOMINIO_RESIDENCIAL_CASA_NOVA_GREEN,`
+**120** - `RESIDENCIAL_RECANTO_DAS_BROMELIAS_III;`
+
+### `Informações da Unidade`:
+#### `Limitação`:
+**0** - `MURADO,`
+**1** - `PARCIALMENTE_MURADO,`
+**2** - `NAO_MURADO;`
+
+#### `Patrimônio`:
+**0** - `PARTICULAR,`
+**1** - `PUBLICO,`
+**2** - `RELIGIOSO,`
+**3** - `OUTROS;`
+
+
+
+### `Informações da edificação`:
+#### `Tipo de imóvel` - [****TipoImovel****]:
+
+**0** - `APARTAMENTO,`
+**1** - `EDIFICIO_COMERCIAL,`
+**2** - `CASA_ISOLADA,`
+**3** - `CASA_GERMINADA_1L,`
+**4** - `CASA_GERMINADA_2L,`
+**5** - `LOJA_GALERIA_SHOPPING,`
+**6** - `CLUBE_CINEMA,`
+**7** - `GINASIO,`
+**8** - `EDIFICACAO_ESPECIAL,`
+**9** - `EDUCACAO,`
+**10** - `TEMPLO,`
+**11** - `GARAGEM_DEPOSITO,`
+**12** - `HOTEL_POUSADA_MOTEL,`
+**13** - `GALPAO,`
+**14** - `INDUSTRIA_FABRICA,`
+**15** - `HOSPITAL_CLINICA,`
+**16** - `SUBSTACAO,`
+**17** - `POSTO_DE_COMBUSTIVEL,`
+**18** - `INSTITUICAO_FINANCEIRA,`
+**19** - `TELHEIRO_EDIFICACAO_PRECARIA,`
+**20** - `CONTRUCAO_PRECARIA,`
+**21** - `TERRENO;`
+
+#### `Tipo de Estrutura`:
+
+**0**	-	`CONCRETO,`
+**1**	-	`MISTA,`
+**2**	-	`METALICA,`
+**3**	-	`ALVENARIA,`
+**4**	-	`MADEIRA,`
+**5**	-	`TAIPA,`
+**6**	-	`OUTROS;`
+
+#### `Utilização do imóvel` - [****UtilizacaoImovel****]:
+
+**0** - `RESIDENCIAL,`
+**1** - `INDUSTRIAL,`
+**2** - `MISTA,`
+**3** - `COMERCIAL,`
+**4** - `HOSPITAL,`
+**5** - `ENTRADA_PUBLICA,`
+**6** - `PRESTACAO_DE_SERVICO,`
+**7** - `EDUCACAO;`
+
+#### `Padrão de Qualidade` - [****PadraoQualidade****]:
+
+**0** - `ESPECIAL,`
+**1** - `OTIMO,`
+**2** - `BOM,`
+**3** - `REGULAR;`
+
+### `Informações do terreno`:
+#### `Pedologia` - [****Pedologia****]:
+
+**0**	-	`NORMAL,`
+**1**	-	`ALAGADO_TOTAL,`
+**2**	-	`ALAGADO_50_POSITIVO,`
+**3**	-	`ALAGADO_50_NEGATIVO;`
+
+#### `Topografia` - [****Topografia****]:
+
+**0**	-	`PLANO,`
+**1**	-	`ACLIVE_DECLIVE,`
+**2**	-	`REDUCAO_DE_CAPACIDADE,`
+**3**	-	`FORMATO_QUE_IMPEDE_CONSTRUCAO;`
+
+#### `Estado de Conservação` - [****EstadoConservacao****]:
+
+**0**	-	`OTIMO,`
+**1**	-	`BOM,`
+**2**	-	`REGULAR,`
+**3**	-	`RUIM;`
+
+#### `Situação do Terreno` - [****SituacaoTerreno****]:
+
+**0**	-	`MEIO_DE_QUADRA,`
+**1**	-	`ENCRAVADO,`
+**2**	-	`ESQUINA,`
+**3**	-	`MAIS_DE_UMA_FRENTE,`
