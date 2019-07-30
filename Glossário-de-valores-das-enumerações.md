@@ -3,8 +3,6 @@
 
 ***
 
-# Glossário de valores das enumerações:
-
 ## Introdução
   Visto que algumas entidades que serão tratadas no sistema, possuem atributos com valores predefinidos, por exemplo, um imóvel possui duas naturezas: Predial ou Territorial, estas, podem ser enumeradas, isto quer dizer que, a palavra "Predial" estará intrinsecamente relacionada com o valor inteiro 0, por conseguinte, a palavra Territorial relacionar-se-á com o valor de número 1; baseado nisto, decidimos demarcá-los com enumeradores. Esta abordagem nos traz mais performance, um ganho exponencial nas transações do banco de dados.
 O documento a seguir deverá auxiliar a utilizar estes valores enumeradores e conhecer os valores enumerados.
