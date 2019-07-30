@@ -596,7 +596,7 @@ O documento a seguir deverá auxiliar a utilizar estes valores enumeradores e co
 
 
 ### `Informações da edificação`:
-#### `Tipo de imóvel` - [****TipoImovel****]:
+#### `Tipo de imóvel`:
 
 **0** - `APARTAMENTO,`
 **1** - `EDIFICIO_COMERCIAL,`
@@ -631,7 +631,7 @@ O documento a seguir deverá auxiliar a utilizar estes valores enumeradores e co
 **5**	-	`TAIPA,`
 **6**	-	`OUTROS;`
 
-#### `Utilização do imóvel` - [****UtilizacaoImovel****]:
+#### `Utilização do imóvel`:
 
 **0** - `RESIDENCIAL,`
 **1** - `INDUSTRIAL,`
@@ -642,7 +642,7 @@ O documento a seguir deverá auxiliar a utilizar estes valores enumeradores e co
 **6** - `PRESTACAO_DE_SERVICO,`
 **7** - `EDUCACAO;`
 
-#### `Padrão de Qualidade` - [****PadraoQualidade****]:
+#### `Padrão de Qualidade`:
 
 **0** - `ESPECIAL,`
 **1** - `OTIMO,`
@@ -650,28 +650,28 @@ O documento a seguir deverá auxiliar a utilizar estes valores enumeradores e co
 **3** - `REGULAR;`
 
 ### `Informações do terreno`:
-#### `Pedologia` - [****Pedologia****]:
+#### `Pedologia`:
 
 **0**	-	`NORMAL,`
 **1**	-	`ALAGADO_TOTAL,`
 **2**	-	`ALAGADO_50_POSITIVO,`
 **3**	-	`ALAGADO_50_NEGATIVO;`
 
-#### `Topografia` - [****Topografia****]:
+#### `Topografia`:
 
 **0**	-	`PLANO,`
 **1**	-	`ACLIVE_DECLIVE,`
 **2**	-	`REDUCAO_DE_CAPACIDADE,`
 **3**	-	`FORMATO_QUE_IMPEDE_CONSTRUCAO;`
 
-#### `Estado de Conservação` - [****EstadoConservacao****]:
+#### `Estado de Conservação`:
 
 **0**	-	`OTIMO,`
 **1**	-	`BOM,`
 **2**	-	`REGULAR,`
 **3**	-	`RUIM;`
 
-#### `Situação do Terreno` - [****SituacaoTerreno****]:
+#### `Situação do Terreno`:
 
 **0**	-	`MEIO_DE_QUADRA,`
 **1**	-	`ENCRAVADO,`
