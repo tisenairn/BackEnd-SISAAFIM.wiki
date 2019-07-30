@@ -2,11 +2,9 @@
 
 
 ***
-
 ## Introdução
   Visto que algumas entidades que serão tratadas no sistema, possuem atributos com valores predefinidos, por exemplo, um imóvel possui duas naturezas: Predial ou Territorial, estas, podem ser enumeradas, isto quer dizer que, a palavra "Predial" estará intrinsecamente relacionada com o valor inteiro 0, por conseguinte, a palavra Territorial relacionar-se-á com o valor de número 1; baseado nisto, decidimos demarcá-los com enumeradores. Esta abordagem nos traz mais performance, um ganho exponencial nas transações do banco de dados.
 O documento a seguir deverá auxiliar a utilizar estes valores enumeradores e conhecer os valores enumerados.
-
 
 ## Sumário
 ### atributos que deverão ser enumerados:
@@ -17,15 +15,15 @@ O documento a seguir deverá auxiliar a utilizar estes valores enumeradores e co
   - Tipo de Subunidade;
   - Bairro;
   - Edifício;
-* [Informações da Unidade:](https://github.com/tisenairn/SMTSIS/wiki/Glossário-de-valores-das-enumerações#informações-da-unidade)
+* [Informações da Unidade:](#informações-da-unidade)
   - Limitação;
   - Patrimônio;
-* [Informações da Edificação:](https://github.com/tisenairn/SMTSIS/wiki/Glossário-de-valores-das-enumerações#informações-da-edificação)
+* [Informações da Edificação:](#informações-da-edificação)
   - Tipo de Imóvel;
   - Tipo de Estrutura;
   - Utilização do Imóvel;
   - Padrão de Qualidade;
-* [Informações do Terreno:](https://github.com/tisenairn/SMTSIS/wiki/Glossário-de-valores-das-enumerações#informações-do-terreno)
+* [Informações do Terreno:](#informações-do-terreno)
   - Pedologia;
   - Topografia;
   - Estado de Conservação;
