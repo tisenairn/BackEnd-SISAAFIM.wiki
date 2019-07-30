@@ -1,5 +1,6 @@
 
 
+
 ***
 
 ## Introdução
@@ -10,21 +11,21 @@ O documento a seguir deverá auxiliar a utilizar estes valores enumeradores e co
 ## Sumário
 ### atributos que deverão ser enumerados:
 ## Imóvel:
-* [Natureza](https://github.com/tisenairn/SMTSIS/wiki/_new#natureza);
-* [Loteamento;](https://github.com/tisenairn/SMTSIS/wiki/_new#loteamento)
-* [Endereço do Imóvel:](https://github.com/tisenairn/SMTSIS/wiki/_new#endereço-do-imóvel)
+* [Natureza](https://github.com/tisenairn/SMTSIS/wiki/Glossário-de-valores-das-enumerações#natureza);
+* [Loteamento;](https://github.com/tisenairn/SMTSIS/wiki/Glossário-de-valores-das-enumerações#loteamento)
+* [Endereço do Imóvel:](https://github.com/tisenairn/SMTSIS/wiki/Glossário-de-valores-das-enumerações#endereço-do-imóvel)
   - Tipo de Subunidade;
   - Bairro;
   - Edifício;
-* [Informações da Unidade:](https://github.com/tisenairn/SMTSIS/wiki/_new#informações-da-unidade)
+* [Informações da Unidade:](https://github.com/tisenairn/SMTSIS/wiki/Glossário-de-valores-das-enumerações#informações-da-unidade)
   - Limitação;
   - Patrimônio;
-* [Informações da Edificação:](https://github.com/tisenairn/SMTSIS/wiki/_new#informações-da-edificação)
+* [Informações da Edificação:](https://github.com/tisenairn/SMTSIS/wiki/Glossário-de-valores-das-enumerações#informações-da-edificação)
   - Tipo de Imóvel;
   - Tipo de Estrutura;
   - Utilização do Imóvel;
   - Padrão de Qualidade;
-* [Informações do Terreno:](https://github.com/tisenairn/SMTSIS/wiki/_new#informações-do-terreno)
+* [Informações do Terreno:](https://github.com/tisenairn/SMTSIS/wiki/Glossário-de-valores-das-enumerações#informações-do-terreno)
   - Pedologia;
   - Topografia;
   - Estado de Conservação;
